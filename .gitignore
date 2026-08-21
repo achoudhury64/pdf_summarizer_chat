@@ -1,0 +1,6 @@
+.venv/
+.env
+*.pdf
+*.docx
+*.xlsx
+*.ipynb
